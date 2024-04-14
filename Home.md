@@ -17,11 +17,12 @@ Once everything is ready, you should be dropped back to your shell's ready promp
 Navigate to your system's hosts file (`/etc/hosts` under *nix and `%systemroot%\system32\drivers\etc\hosts` under Windows) and add entries for:
 ```
 127.0.0.1 animebytes.local
+127.0.0.1 tracker.animebytes.local
 127.0.0.1 mei.animebytes.local
 127.0.0.1 status.animebytes.local
 ```
 
-Navigate to `vagrant/configs/etc/nginx` directory and import certificate named `status.pem` in your system's local trust store. For Firefox, you may need to import it manually from Settings page. The self-signed certificate is valid only for domain `status.animebytes.local`
+Navigate to `vagrant/configs/etc/nginx` directory and import certificate named `status.local.pem` in your system's local trust store. For Firefox, you may need to import it manually from Settings page. The self-signed certificate is valid only for domain `status.animebytes.local`
 
 ### Using environment
 
